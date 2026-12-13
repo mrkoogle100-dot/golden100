@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_sunny_canvas">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nav_settings"
+            android:textColor="?attr/aurumTextMain"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 1. Appearance -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/settings_appearance"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <RadioGroup
+                    android:id="@+id/radioThemeGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbThemeSunnyGlass"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Sunny Glass (Default)" />
+
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbThemeGoldenDark"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Golden Dark" />
+
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbThemeAmoled"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="AMOLED Black Gold" />
+
+                    <com.google.android.material.radiobutton.MaterialRadioButton
+                        android:id="@+id/rbThemeSystem"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Follow System" />
+                </RadioGroup>
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchCircularArtwork"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Circular Album Artwork (Now Playing)" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchNotificationArtwork"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Lockscreen &amp; Notification Artwork" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 2. Typography -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_typography"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupFonts"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipFontSystem"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="System" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipFontSans"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="Sans" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipFontSerif"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="Serif" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <TextView
+                    android:id="@+id/txtFontScaleLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Font Size: 100%"
+                    android:textColor="?attr/aurumTextSecondary"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderFontScale"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="0.05"
+                    android:valueFrom="0.85"
+                    android:valueTo="1.25"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+
+                <TextView
+                    android:id="@+id/txtTypographyPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_glass_list_item"
+                    android:padding="12dp"
+                    android:text="Live Preview: AnniePlayer plays local audio offline."
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="15sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 3. Playback -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_playback"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtCrossfadeLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Crossfade Duration: Off (0s)"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="14sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderCrossfade"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="1"
+                    android:valueFrom="0"
+                    android:valueTo="12"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchFadePlayPause"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Smooth Fade on Play / Pause" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchGaplessPlayback"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Gapless Playback" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchShakeToSkip"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Shake Phone to Skip Track" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchPauseOnNoisy"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Pause on Headphones / Bluetooth Unplug" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchRememberSpeed"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Remember Playback Speed" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchResumePosition"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Resume Last Position on Startup" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Default Sleep Timer Duration"
+                    android:textColor="?attr/aurumTextSecondary"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupSleepDefaults"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipSleep15"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="15 min" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipSleep30"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="30 min" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipSleep60"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="60 min" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchSleepStopDefault"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Sleep Timer Stops Playback (vs Pause)" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOpenSleepDefaults"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="start|center_vertical"
+                    android:text="Open Sleep Timer"
+                    android:textColor="?attr/aurumGoldLight" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 4. Library -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_library"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchAutoScanLaunch"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Auto-Scan Local Music on Launch" />
+
+                <TextView
+                    android:id="@+id/txtMinDurationLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Minimum Track Duration: 10s"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="14sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderMinDuration"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="5"
+                    android:valueFrom="0"
+                    android:valueTo="60"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSettingsRescan"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="start|center_vertical"
+                    android:text="@string/rescan_library"
+                    android:textColor="?attr/aurumGoldLight" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSettingsFolders"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="start|center_vertical"
+                    android:text="Manage Included &amp; Excluded Folders"
+                    android:textColor="?attr/aurumTextMain" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSettingsDuplicates"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="start|center_vertical"
+                    android:text="@string/duplicate_detector"
+                    android:textColor="?attr/aurumTextMain" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 5. Lyrics -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_lyrics"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchLyricsAutoScroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Auto-scroll Synchronized Lyrics" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchKeepScreenLyrics"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Keep Screen On While Viewing Lyrics" />
+
+                <TextView
+                    android:id="@+id/txtLyricsSizeLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Lyrics Text Size: 17sp"
+                    android:textColor="?attr/aurumTextSecondary"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderLyricsTextSize"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="1"
+                    android:valueFrom="14"
+                    android:valueTo="26"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 6. Audio -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_audio"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSettingsEqualizer"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="start|center_vertical"
+                    android:text="Open 5-Band Equalizer &amp; Presets"
+                    android:textColor="?attr/aurumGoldLight" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchSettingsLoudness"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Loudness Enhancer" />
+
+                <TextView
+                    android:id="@+id/txtSettingsBassLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Bass Boost: 0%"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderSettingsBass"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="50"
+                    android:valueFrom="0"
+                    android:valueTo="1000"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+
+                <TextView
+                    android:id="@+id/txtSettingsVirtLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="3D Virtualizer Surround: 0%"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderSettingsVirtualizer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="50"
+                    android:valueFrom="0"
+                    android:valueTo="1000"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+
+                <TextView
+                    android:id="@+id/txtDefaultSpeedLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Default Playback Speed: 1.00x"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderDefaultSpeed"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stepSize="0.05"
+                    android:value="1.0"
+                    android:valueFrom="0.50"
+                    android:valueTo="2.00"
+                    app:thumbColor="?attr/aurumGold"
+                    app:trackColorActive="?attr/aurumGold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 7. Storage & Backup -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_storage"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtArtworkCacheSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Artwork Cache: 0 B"
+                    android:textColor="?attr/aurumTextSecondary"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnClearArtworkCache"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:text="Clear Artwork Cache"
+                    android:textColor="?attr/aurumGoldLight"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="?attr/aurumGold" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnExportBackup"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:text="Backup Playlists &amp; Settings (Local File)"
+                    android:textColor="?attr/aurumTextMain"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="?attr/aurumGlassBorder" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRestoreBackup"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:text="Restore Playlists &amp; Settings Backup"
+                    android:textColor="?attr/aurumTextMain"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="?attr/aurumGlassBorder" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 8. About -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/settings_about"
+            android:textColor="?attr/aurumGoldLight"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:cardBackgroundColor="?attr/aurumGlassCard"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:strokeColor="?attr/aurumGlassBorder"
+            app:strokeWidth="1.2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/txtAboutVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AnniePlayer v1.0 • Strictly Offline Local Player"
+                    android:textColor="?attr/aurumTextMain"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/offline_badge"
+                    android:textColor="?attr/aurumGoldLight"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLicenses"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:gravity="start|center_vertical"
+                    android:text="Open-source Licenses"
+                    android:textColor="?attr/aurumGoldLight" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

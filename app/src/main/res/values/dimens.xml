@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+
+    <dimen name="min_touch_target">48dp</dimen>
+    <dimen name="corner_sm">10dp</dimen>
+    <dimen name="corner_md">16dp</dimen>
+    <dimen name="corner_lg">24dp</dimen>
+
+    <dimen name="artwork_list">52dp</dimen>
+    <dimen name="artwork_mini">46dp</dimen>
+    <dimen name="artwork_grid">160dp</dimen>
+    <dimen name="mini_player_height">68dp</dimen>
+</resources>

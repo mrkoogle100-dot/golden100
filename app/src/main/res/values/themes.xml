@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Default Theme: Sunny Glass -->
+    <style name="Theme.AurumMusic.SunnyGlass" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sunny_gold</item>
+        <item name="colorOnPrimary">@color/sunny_on_gold</item>
+        <item name="colorPrimaryContainer">@color/sunny_nav_indicator</item>
+        <item name="colorOnPrimaryContainer">@color/sunny_gold_light</item>
+        <item name="colorSecondary">@color/sunny_gold_light</item>
+        <item name="colorOnSecondary">@color/sunny_on_gold</item>
+        <item name="colorSecondaryContainer">@color/sunny_nav_indicator</item>
+        <item name="colorOnSecondaryContainer">@color/sunny_gold_light</item>
+        <item name="android:colorBackground">@color/sunny_bg_main</item>
+        <item name="colorSurface">@color/sunny_surface</item>
+        <item name="colorOnSurface">@color/sunny_text_main</item>
+        <item name="colorOnSurfaceVariant">@color/sunny_text_secondary</item>
+        <item name="colorSurfaceContainer">@color/sunny_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/sunny_elevated</item>
+        <item name="colorOutline">@color/sunny_divider</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="aurumBgMain">@color/sunny_bg_main</item>
+        <item name="aurumBgSecondary">@color/sunny_bg_secondary</item>
+        <item name="aurumSurface">@color/sunny_surface</item>
+        <item name="aurumElevated">@color/sunny_elevated</item>
+        <item name="aurumGold">@color/sunny_gold</item>
+        <item name="aurumGoldLight">@color/sunny_gold_light</item>
+        <item name="aurumOnGold">@color/sunny_on_gold</item>
+        <item name="aurumTextMain">@color/sunny_text_main</item>
+        <item name="aurumTextSecondary">@color/sunny_text_secondary</item>
+        <item name="aurumDivider">@color/sunny_divider</item>
+        <item name="aurumStroke">@color/sunny_stroke</item>
+        <item name="aurumFontFamily">sans-serif</item>
+
+        <item name="aurumGlassCard">@color/sunny_glass_card</item>
+        <item name="aurumGlassBorder">@color/sunny_glass_border</item>
+        <item name="aurumGlassPill">@color/sunny_glass_pill</item>
+        <item name="aurumGlassDock">@color/sunny_glass_dock</item>
+        <item name="aurumSunWarm">@color/sunny_sun_warm</item>
+        <item name="aurumSunGlow">@color/sunny_sun_glow</item>
+    </style>
+
+    <style name="Theme.AurumMusic.LightGold" parent="Theme.AurumMusic.SunnyGlass" />
+
+    <style name="Theme.AurumMusic.GoldenDark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/aurum_gold</item>
+        <item name="colorOnPrimary">@color/aurum_on_gold</item>
+        <item name="colorPrimaryContainer">@color/aurum_gold_15</item>
+        <item name="colorOnPrimaryContainer">@color/aurum_gold_light</item>
+        <item name="colorSecondary">@color/aurum_gold_light</item>
+        <item name="colorOnSecondary">@color/aurum_on_gold</item>
+        <item name="colorSecondaryContainer">@color/aurum_gold_15</item>
+        <item name="colorOnSecondaryContainer">@color/aurum_gold_light</item>
+        <item name="android:colorBackground">@color/aurum_bg_main</item>
+        <item name="colorSurface">@color/aurum_surface</item>
+        <item name="colorOnSurface">@color/aurum_text_main</item>
+        <item name="colorOnSurfaceVariant">@color/aurum_text_secondary</item>
+        <item name="colorSurfaceContainer">@color/aurum_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/aurum_elevated</item>
+        <item name="colorOutline">@color/aurum_divider</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="aurumBgMain">@color/aurum_bg_main</item>
+        <item name="aurumBgSecondary">@color/aurum_bg_secondary</item>
+        <item name="aurumSurface">@color/aurum_surface</item>
+        <item name="aurumElevated">@color/aurum_elevated</item>
+        <item name="aurumGold">@color/aurum_gold</item>
+        <item name="aurumGoldLight">@color/aurum_gold_light</item>
+        <item name="aurumOnGold">@color/aurum_on_gold</item>
+        <item name="aurumTextMain">@color/aurum_text_main</item>
+        <item name="aurumTextSecondary">@color/aurum_text_secondary</item>
+        <item name="aurumDivider">@color/aurum_divider</item>
+        <item name="aurumStroke">@color/aurum_stroke</item>
+        <item name="aurumFontFamily">sans-serif</item>
+
+        <item name="aurumGlassCard">@color/aurum_glass_card</item>
+        <item name="aurumGlassBorder">@color/aurum_glass_border</item>
+        <item name="aurumGlassPill">@color/aurum_glass_pill</item>
+        <item name="aurumGlassDock">@color/aurum_glass_dock</item>
+        <item name="aurumSunWarm">@color/aurum_sun_warm</item>
+        <item name="aurumSunGlow">@color/aurum_sun_glow</item>
+    </style>
+
+    <style name="Theme.AurumMusic.AmoledGold" parent="Theme.AurumMusic.GoldenDark">
+        <item name="android:colorBackground">@color/amoled_bg_main</item>
+        <item name="colorSurface">@color/amoled_surface</item>
+        <item name="colorSurfaceContainer">@color/amoled_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/amoled_elevated</item>
+        <item name="colorOutline">@color/amoled_divider</item>
+
+        <item name="aurumBgMain">@color/amoled_bg_main</item>
+        <item name="aurumBgSecondary">@color/amoled_bg_secondary</item>
+        <item name="aurumSurface">@color/amoled_surface</item>
+        <item name="aurumElevated">@color/amoled_elevated</item>
+        <item name="aurumDivider">@color/amoled_divider</item>
+        <item name="aurumGlassCard">@color/amoled_glass_card</item>
+        <item name="aurumGlassDock">@color/amoled_glass_dock</item>
+    </style>
+
+    <style name="Theme.AurumMusic.FollowSystem" parent="Theme.AurumMusic.SunnyGlass" />
+
+    <!-- Typography Overlays -->
+    <style name="ThemeOverlay.Aurum.FontSystem" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="aurumFontFamily">sans-serif</item>
+    </style>
+
+    <style name="ThemeOverlay.Aurum.FontSans" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="aurumFontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="ThemeOverlay.Aurum.FontSerif" parent="">
+        <item name="android:fontFamily">serif</item>
+        <item name="aurumFontFamily">serif</item>
+    </style>
+
+    <!-- Full-screen modal theme inheriting Sunny Glass palette -->
+    <style name="Theme.AurumMusic.FullScreenDialog" parent="Theme.AurumMusic.SunnyGlass">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@drawable/bg_sunny_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- YouTube-style fluffy glassy tab text -->
+    <style name="AnnieGlassTabText" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!-- Fluffy glass bottom nav active pill -->
+    <style name="AnnieGlassNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/sunny_nav_indicator</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">34dp</item>
+        <item name="shapeAppearance">@style/AnniePillShape</item>
+    </style>
+
+    <style name="AnniePillShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="AurumRoundedArtwork" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="AurumRoundedArtworkLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="AurumCircularArtwork" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

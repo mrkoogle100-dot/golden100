@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="aurumBgMain" format="color" />
+    <attr name="aurumBgSecondary" format="color" />
+    <attr name="aurumSurface" format="color" />
+    <attr name="aurumElevated" format="color" />
+    <attr name="aurumGold" format="color" />
+    <attr name="aurumGoldLight" format="color" />
+    <attr name="aurumOnGold" format="color" />
+    <attr name="aurumTextMain" format="color" />
+    <attr name="aurumTextSecondary" format="color" />
+    <attr name="aurumDivider" format="color" />
+    <attr name="aurumStroke" format="color" />
+    <attr name="aurumFontFamily" format="string" />
+
+    <!-- Sunny Glassy surface & pill attributes -->
+    <attr name="aurumGlassCard" format="color" />
+    <attr name="aurumGlassBorder" format="color" />
+    <attr name="aurumGlassPill" format="color" />
+    <attr name="aurumGlassDock" format="color" />
+    <attr name="aurumSunWarm" format="color" />
+    <attr name="aurumSunGlow" format="color" />
+</resources>

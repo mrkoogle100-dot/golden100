@@ -1,0 +1,6 @@
+{
+  "name": "AnniePlayer",
+  "description": "Sunny Glassy Offline Local Music Player powered by AndroidX Media3, Room, and SQLite FTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
